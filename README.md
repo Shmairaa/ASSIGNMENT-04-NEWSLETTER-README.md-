@@ -14,7 +14,7 @@ This industry talk introduced students to the changing demands of the IT industr
 
 ## 📄 Assignment Outcome
 
-[View Assignment Newsletter](blob/main/ASS4%20NEWSLETTER%20(1).pdf)
+[View Assignment Newsletter](-/blob/main/ASS4%20NEWSLETTER%20(1).pdf)
 
 ## 🧠 Knowledge Gained
 
